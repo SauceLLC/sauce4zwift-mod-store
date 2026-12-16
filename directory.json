@@ -256,7 +256,7 @@
                 "hash": "c67d43534045424650deffd723bb35d1ce417e42e3e4c24a2bb2d1afe5ec2928",
                 "url": "https://mod-api.sauce.llc/assets/hill_radar/c67d43534045424650deffd723bb35d1ce417e42e3e4c24a2bb2d1afe5ec2928.zip",
                 "size": 216677,
-                "updated": 1797398584120,
+                "updated": 1797398644163,
                 "notes": "0.6.0\n- Zoom long climbs: the next 1, 2 or 5 km in detail on long climbs, with the whole climb in a strip underneath.\n- Climb comparisons: time vs last/best time and power vs last time, for climbs repeated by lap or route.\n- New live stat: estimated time to top. Up to 8 live stats.\n- Video routes: climbs named after their in-game KOMs (e.g. River Rising, Onion Climb).\n- Climb and lap totals (3/5 · lap 2/3); climbs shown when riding on after an event.\n- Upcoming climbs list scrolls; settings for features that are off are hidden.\n- Near-flat approaches no longer counted before a KOM; coloured grade number readable on every theme.",
                 "minVersion": "2.3.0"
             }
