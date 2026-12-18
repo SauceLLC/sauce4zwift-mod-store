@@ -139,15 +139,15 @@
         "name": "DosenHuhn for S4Z",
         "releases": [
             {
-                "version": "0.2.3",
-                "hash": "1cb1b318fa2daac3a5fdb416d70a4dbffa8726e0503c23a4ef3a6c5a2f121530",
-                "url": "https://mod-api.sauce.llc/assets/dosenhuhn_for_s4z/1cb1b318fa2daac3a5fdb416d70a4dbffa8726e0503c23a4ef3a6c5a2f121530.zip",
-                "size": 2029330,
-                "updated": 1764418272420,
-                "notes": "grid: adapted to new getWebWindowManifests\nwbal_update: adapted to zwiftracing api changed endpoint"
+                "version": "0.3.0",
+                "hash": "a20a1c855cadd3e3c5d7b6a6ed60a95dc2e94d137aab3970e0d9c3291fe5c008",
+                "url": "https://mod-api.sauce.llc/assets/dosenhuhn_for_s4z/a20a1c855cadd3e3c5d7b6a6ed60a95dc2e94d137aab3970e0d9c3291fe5c008.zip",
+                "size": 743141,
+                "updated": 1797580469174,
+                "notes": "0.3.0\n- New window \"Power pedals / dual recording\": BLE pedal pairing, live Pedals vs Zwift power/cadence/Δ, L/R balance, 1 Hz recording with altitude and distance.\n- Recording: arm mode (auto-start at event start or movement), 10 s pre-roll, configurable auto-stop limits, charts with zoom + altitude background, deviation checks (OK/WARN/HIGH), JSON/CSV export.\n- New pedals settings: font/chart scaling, arm mode, pre-roll, auto-stop limits, Zwift data source.\n- wPrime/CP update: Morton-3P estimation when ZwiftRacing omits CP/AWC, Source column; groups: customizable subgroup ring colors (A-E)."
             }
         ],
-        "description": "## DosenHuhn Mod Collection\n### wprime and cp update\n\nThis window will fetch the wprime and cp data for either \n- teamid of all registered club riders from zwiftracing.app (zwiftracing api key required)\n- from intervals.icu\n- local json file with following structure:\n\n### groups\nThe groups mod shows the team badge from the watched rider and teammates left of the bubbles. In zoomed view the metrics shown are configurable up to 2 values per line. Wbal included.\n\n### nearby\nThe nearby mod added in settings the option to show teammates only.\n  \n### averages\nThis windows shows the some collected average values like power and hr.\n\n### states\nShows actual state values like gradient, pwr, hr, speed and wbal. The pwr field swaps to w/kg at a gradient > 3.5\n  \n### powerdist\nOnly a horizontal stacked bar chart showing the power distribution within the coggan zones (or selected zones)\n  \n### powercolor\nA empty window just changing its backround color related to actual power zone\n  \n### gradient\nThis window shows the actual gradient. (The gradient is calculated if rider moved at least 5m)\n\n### grid \nThis window supports a grid view of multiple other sauce widgets. Browser only\n",
+        "description": "## DosenHuhn Mod Collection\n\n- **wPrime & CP update** – Set CP/W' for club riders from ZwiftRacing (API key), intervals.icu or JSON. Estimates CP/W' (Morton 3P) when ZwiftRacing omits them and shows the source per rider.\n- **Power pedals / dual recording** – Pair BLE power pedals, see live Pedals vs Zwift power/cadence/Δ and L/R balance, record 1 Hz dual recordings (altitude, distance, HR) with event/movement auto-start, pre-roll, charts, deviation checks and JSON/CSV export. Requires Web Bluetooth in a Chromium browser.\n- **groups** – Team badges and configurable group/zoomed metrics (incl. W'bal); subgroup ring colors (A–E) customizable.\n- **nearby** – Nearby athlete table with teammate filter and configurable columns.\n- **averages** – Rolling 1/5/20 min averages and peaks for power, speed and HR.\n- **states** – Live power/W/kg, cadence, HR, speed, W'bal, gradient and supertuck hint.\n- **gradient** – Current smoothed gradient.\n- **powerdist** – Time-in-power-zones bar chart.\n- **powercolor** – Window background color follows the current power zone.\n- **grid** – Browser-only dashboard to arrange other Sauce windows in a grid (profiles, import/export).",
         "homeURL": "https://github.com/BasWeg/dosenhuhn_s4z_mods",
         "logoURL": "https://raw.githubusercontent.com/BasWeg/dosenhuhn_s4z_mods/refs/heads/main/assets/images/dosenhuhn_s4z_mods.webp",
         "created": 1764370800000,
