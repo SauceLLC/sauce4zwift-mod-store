@@ -160,12 +160,12 @@
         "created": 1767603168118,
         "releases": [
             {
-                "version": "3.8.0",
-                "hash": "7c988166d3bbb131833e85fdd1968e72c70553c482d49ac4b454c916939dccea",
-                "url": "https://mod-api.sauce.llc/assets/degre/7c988166d3bbb131833e85fdd1968e72c70553c482d49ac4b454c916939dccea.zip",
-                "size": 663861,
-                "updated": 1794752796862,
-                "notes": "Chat Translate: new Gemini AI voices (beta). With your Gemini key every rider gets a natural voice of their own, always the same one. Free keys have a per-minute limit: near it, the computer voices take over and a note in the chat tells you why. New always-visible button to mute or unmute the voice with one click (no Gemini requests while muted). Messages from the same rider are read together, and messages Sauce failed to pass on are recovered automatically."
+                "version": "3.9.0",
+                "hash": "0037a1e34c71f3ebe12690412186af2422d22284230278ee6a3150cb909ef060",
+                "url": "https://mod-api.sauce.llc/assets/degre/0037a1e34c71f3ebe12690412186af2422d22284230278ee6a3150cb909ef060.zip",
+                "size": 673734,
+                "updated": 1798651819406,
+                "notes": "Chat Translate v1.3: Google Cloud voices (a fixed voice for every rider, large free monthly allowance, no per-minute limits); new Speak to the chat: press a key, speak in your language and the message goes to the Zwift chat translated, while the read-aloud, the DEGRE Radio and the DEGRE Player go quiet. Radio v1.6: new Song to the chat, writes the song on air in the Zwift chat. Both need Sauce's Game Connection. Settings explanations behind an info button."
             }
         ],
         "description": "Professional widget collection for competitive Zwift racing and streaming.\n\n* **Power Bar** - Dynamic power zone visualization\n* **Attack Radar** - Detects attacks with audio alerts and attacker stats\n* **Finish Well** - Final km countdown with bell and checkered flag\n* **Player** - Music player with NowPlay integration\n* **Radio** - NowPlay web radio in sync with the website: stations, votes, song requests\n* **Chat Translate** - Zwift chat translated into your language, optionally read aloud, also with Gemini AI voices (one per rider)\n* **Ticker** - Customizable scrolling text overlay",
