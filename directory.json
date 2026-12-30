@@ -161,11 +161,11 @@
         "releases": [
             {
                 "version": "3.9.0",
-                "hash": "0fc25e4c5b7676040975a9d18141d21628add927e46153dbd49ae46a091a5b2c",
-                "url": "https://mod-api.sauce.llc/assets/degre/0fc25e4c5b7676040975a9d18141d21628add927e46153dbd49ae46a091a5b2c.zip",
-                "size": 671355,
-                "updated": 1798648690834,
-                "notes": "Chat Translate v1.3: Google Cloud voices (a fixed voice for every rider, large free monthly allowance, no per-minute limits); new Speak to the chat: press a key, speak in your language and the message goes to the Zwift chat translated (needs Sauce's Game Connection); settings explanations behind an info button."
+                "hash": "c02381d897c0beb132232b4326aa9a1a755f8e3767382fe7282fd713f0a6e8ed",
+                "url": "https://mod-api.sauce.llc/assets/degre/c02381d897c0beb132232b4326aa9a1a755f8e3767382fe7282fd713f0a6e8ed.zip",
+                "size": 673541,
+                "updated": 1798649025909,
+                "notes": "Chat Translate v1.3: Google Cloud voices (a fixed voice for every rider, large free monthly allowance, no per-minute limits); new Speak to the chat: press a key, speak in your language and the message goes to the Zwift chat translated, while the read-aloud and the DEGRE Radio go quiet. Radio v1.6: new Song to the chat, writes the song on air in the Zwift chat. Both need Sauce's Game Connection. Settings explanations behind an info button."
             }
         ],
         "description": "Professional widget collection for competitive Zwift racing and streaming.\n\n* **Power Bar** - Dynamic power zone visualization\n* **Attack Radar** - Detects attacks with audio alerts and attacker stats\n* **Finish Well** - Final km countdown with bell and checkered flag\n* **Player** - Music player with NowPlay integration\n* **Radio** - NowPlay web radio in sync with the website: stations, votes, song requests\n* **Chat Translate** - Zwift chat translated into your language, optionally read aloud, also with Gemini AI voices (one per rider)\n* **Ticker** - Customizable scrolling text overlay",
