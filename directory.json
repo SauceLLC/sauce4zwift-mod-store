@@ -160,12 +160,12 @@
         "created": 1767603168118,
         "releases": [
             {
-                "version": "3.8.0",
-                "hash": "7c988166d3bbb131833e85fdd1968e72c70553c482d49ac4b454c916939dccea",
-                "url": "https://mod-api.sauce.llc/assets/degre/7c988166d3bbb131833e85fdd1968e72c70553c482d49ac4b454c916939dccea.zip",
-                "size": 663861,
-                "updated": 1794752796862,
-                "notes": "Chat Translate: new Gemini AI voices (beta). With your Gemini key every rider gets a natural voice of their own, always the same one. Free keys have a per-minute limit: near it, the computer voices take over and a note in the chat tells you why. New always-visible button to mute or unmute the voice with one click (no Gemini requests while muted). Messages from the same rider are read together, and messages Sauce failed to pass on are recovered automatically."
+                "version": "3.9.0",
+                "hash": "0fc25e4c5b7676040975a9d18141d21628add927e46153dbd49ae46a091a5b2c",
+                "url": "https://mod-api.sauce.llc/assets/degre/0fc25e4c5b7676040975a9d18141d21628add927e46153dbd49ae46a091a5b2c.zip",
+                "size": 671355,
+                "updated": 1798648690834,
+                "notes": "Chat Translate v1.3: Google Cloud voices (a fixed voice for every rider, large free monthly allowance, no per-minute limits); new Speak to the chat: press a key, speak in your language and the message goes to the Zwift chat translated (needs Sauce's Game Connection); settings explanations behind an info button."
             }
         ],
         "description": "Professional widget collection for competitive Zwift racing and streaming.\n\n* **Power Bar** - Dynamic power zone visualization\n* **Attack Radar** - Detects attacks with audio alerts and attacker stats\n* **Finish Well** - Final km countdown with bell and checkered flag\n* **Player** - Music player with NowPlay integration\n* **Radio** - NowPlay web radio in sync with the website: stations, votes, song requests\n* **Chat Translate** - Zwift chat translated into your language, optionally read aloud, also with Gemini AI voices (one per rider)\n* **Ticker** - Customizable scrolling text overlay",
