@@ -252,16 +252,16 @@
         "created": 1791354312166,
         "releases": [
             {
-                "version": "0.6.0",
-                "hash": "c67d43534045424650deffd723bb35d1ce417e42e3e4c24a2bb2d1afe5ec2928",
-                "url": "https://mod-api.sauce.llc/assets/hill_radar/c67d43534045424650deffd723bb35d1ce417e42e3e4c24a2bb2d1afe5ec2928.zip",
-                "size": 216677,
-                "updated": 1797398644163,
-                "notes": "0.6.0\n- Zoom long climbs: the next 1, 2 or 5 km in detail on long climbs, with the whole climb in a strip underneath.\n- Climb comparisons: time vs last/best time and power vs last time, for climbs repeated by lap or route.\n- New live stat: estimated time to top. Up to 8 live stats.\n- Video routes: climbs named after their in-game KOMs (e.g. River Rising, Onion Climb).\n- Climb and lap totals (3/5 · lap 2/3); climbs shown when riding on after an event.\n- Upcoming climbs list scrolls; settings for features that are off are hidden.\n- Near-flat approaches no longer counted before a KOM; coloured grade number readable on every theme.",
+                "version": "0.7.0",
+                "hash": "3735bba2d17a23587975fb0a6b3ec3b6e7fc340c30c7894c629650f7f95a1922",
+                "url": "https://mod-api.sauce.llc/assets/hill_radar/3735bba2d17a23587975fb0a6b3ec3b6e7fc340c30c7894c629650f7f95a1922.zip",
+                "size": 236856,
+                "updated": 1798729040198,
+                "notes": "0.7.0\n- Steep ramps outlined on the profile, with a countdown to the next one and a steep section warning (off by default).\n- Steepest 100 m, 500 m and 1 km of each climb (off by default).\n- Route remaining: distance, ascent and climbs left to the finish or the end of the lap (off by default).\n- Live stats and climb summaries work without a selected route.\n- Settings grouped into collapsible sections.\n- More climbs named, including some from Brian Mudge's S4Z mods.\n- Set-distance events: distance to the finish matches Zwift. Timed events no longer show a finish after the first lap.\n- Fixed climbs getting mixed up on Better Lap Than Never; Aqueduc KOM climbs in France run to the KOM line.",
                 "minVersion": "2.3.0"
             }
         ],
-        "description": "Finds the climbs on the route you're riding and shows the current or next climb, like a bike computer's climb feature.\n* Profile of the climb colored by gradient, with your position, section grades and summit elevation; hover it for the gradient at any point\n* Distance to the top and climbing left, including re-climbing any dips\n* Official Zwift KOMs and well-known unofficial climbs are named; climbs are numbered across laps\n* Climb Portal climbs, named and scaled to your difficulty setting\n* Live climb stats while climbing and a summary at the top: time, power, W/kg, VAM, heart rate, speed and cadence\n* Other riders on the climb profile (optional)\n* Upcoming climbs and a Route climbs list; click any climb to preview it\n* All / Medium and large / Only large climb detection; Auto, metric or imperial units; Sauce themes",
+        "description": "Finds the climbs on the route you're riding and shows the current or next climb, like a bike computer's climb feature.\n* Profile of the climb colored by gradient, with your position, section grades and summit elevation; hover it for the gradient at any point\n* Distance to the top and climbing left, including re-climbing any dips\n* Steep ramps marked on the profile with a countdown to the next one, and the steepest 100 m, 500 m and 1 km (optional)\n* Distance, ascent and climbs left to the finish or the end of the lap (optional)\n* Official Zwift KOMs and well-known unofficial climbs are named; climbs are numbered across laps\n* Climb Portal climbs, named and scaled to your difficulty setting\n* Live climb stats and a summary at the top: time, power, W/kg, VAM, heart rate, speed and cadence\n* Compare your time and power when you repeat a climb, and zoom in on long climbs (optional)\n* Other riders on the climb profile (optional)\n* Upcoming climbs and a Route climbs list; click any climb to preview it\n* All / Medium and large / Only large climb detection, with gentle climbs optional; Auto, metric or imperial units; Sauce themes",
         "homeURL": "https://github.com/Aryeh95/s4z-hill-radar",
         "logoURL": "https://raw.githubusercontent.com/Aryeh95/s4z-hill-radar/refs/tags/v0.3.0/logo.png",
         "tags": [
